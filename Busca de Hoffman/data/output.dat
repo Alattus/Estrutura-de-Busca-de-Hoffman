@@ -1,0 +1,138 @@
+========================================
+TEXTO ID: 1
+========================================
+--- 1. Tabela de Codigos ---
+A: 1100
+com: 1010
+conecta: 1101
+dispositivos: 1001
+e: 1011
+em: 011
+escala: 1110
+global: 1000
+internet: 001
+pacotes: 000
+rapidez.: 010
+transmite: 1111
+
+--- 2. Estrutura da Arvore ---
+|__ [NO INTERNO: 12]
+   |__ [NO INTERNO: 4]
+      |__ [NO INTERNO: 2]
+         |__ pacotes (1)
+         |__ internet (1)
+      |__ [NO INTERNO: 2]
+         |__ rapidez. (1)
+         |__ em (1)
+   |__ [NO INTERNO: 8]
+      |__ [NO INTERNO: 4]
+         |__ [NO INTERNO: 2]
+            |__ global (1)
+            |__ dispositivos (1)
+         |__ [NO INTERNO: 2]
+            |__ com (1)
+            |__ e (1)
+      |__ [NO INTERNO: 4]
+         |__ [NO INTERNO: 2]
+            |__ A (1)
+            |__ conecta (1)
+         |__ [NO INTERNO: 2]
+            |__ escala (1)
+            |__ transmite (1)
+
+--- 3. Texto Comprimido (Binario) ---
+11000011101100101111101000101111110001010010
+
+--- 4. Dados para Decodificacao (Original) ---
+A internet conecta dispositivos em escala global e transmite pacotes com rapidez.
+
+========================================
+TEXTO ID: 2
+========================================
+--- 1. Tabela de Codigos ---
+O: 010
+arquivos: 1111
+distribuidos: 011
+hospeda: 001
+pela: 000
+que: 101
+rede.: 1100
+sao: 1110
+servidor: 100
+virtualmente: 1101
+
+--- 2. Estrutura da Arvore ---
+|__ [NO INTERNO: 10]
+   |__ [NO INTERNO: 4]
+      |__ [NO INTERNO: 2]
+         |__ pela (1)
+         |__ hospeda (1)
+      |__ [NO INTERNO: 2]
+         |__ O (1)
+         |__ distribuidos (1)
+   |__ [NO INTERNO: 6]
+      |__ [NO INTERNO: 2]
+         |__ servidor (1)
+         |__ que (1)
+      |__ [NO INTERNO: 4]
+         |__ [NO INTERNO: 2]
+            |__ rede. (1)
+            |__ virtualmente (1)
+         |__ [NO INTERNO: 2]
+            |__ sao (1)
+            |__ arquivos (1)
+
+--- 3. Texto Comprimido (Binario) ---
+0101000011111101111001111010001100
+
+--- 4. Dados para Decodificacao (Original) ---
+O servidor hospeda arquivos que sao distribuidos virtualmente pela rede.
+
+========================================
+TEXTO ID: 3
+========================================
+--- 1. Tabela de Codigos ---
+Os: 1100
+a: 1010
+conexao.: 1101
+da: 1001
+digitais: 1011
+e: 011
+garantem: 1110
+gerenciam: 1000
+integridade: 001
+o: 000
+protocolos: 010
+trafego: 1111
+
+--- 2. Estrutura da Arvore ---
+|__ [NO INTERNO: 12]
+   |__ [NO INTERNO: 4]
+      |__ [NO INTERNO: 2]
+         |__ o (1)
+         |__ integridade (1)
+      |__ [NO INTERNO: 2]
+         |__ protocolos (1)
+         |__ e (1)
+   |__ [NO INTERNO: 8]
+      |__ [NO INTERNO: 4]
+         |__ [NO INTERNO: 2]
+            |__ gerenciam (1)
+            |__ da (1)
+         |__ [NO INTERNO: 2]
+            |__ a (1)
+            |__ digitais (1)
+      |__ [NO INTERNO: 4]
+         |__ [NO INTERNO: 2]
+            |__ Os (1)
+            |__ conexao. (1)
+         |__ [NO INTERNO: 2]
+            |__ garantem (1)
+            |__ trafego (1)
+
+--- 3. Texto Comprimido (Binario) ---
+11000101011100000011110111110101000110011101
+
+--- 4. Dados para Decodificacao (Original) ---
+Os protocolos digitais gerenciam o trafego e garantem a integridade da conexao.
+
